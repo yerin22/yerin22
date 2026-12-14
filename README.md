@@ -25,6 +25,7 @@
 - Streamlit 기반 웹 애플리케이션 구현
 
 **Tech Stack:** Python, MediaPipe, PyTorch, GCN, Streamlit
+
 **Repository:** [GitHub](https://github.com/AIDS-snowball/2025_1_colabo_lab)
 
 ### Research
