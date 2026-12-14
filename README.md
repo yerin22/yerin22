@@ -2,19 +2,19 @@
 
 데이터를 통해 문제를 발견하고, 의미 있는 인사이트를 도출하는 데이터 분석가입니다.
 
-### About Me
+### 🧑‍💻 About Me
 - 데이터 분석 및 시각화
 - 데이터 전처리 및 품질 관리
 - 머신러닝 기반 예측 모델링
 - 데이터 기반 의사결정 지원
 
-### Tech Stack
+### 🛠️ Tech Stack
 - **Programming:** Python, SQL
 - **Data Processing:** Pandas, NumPy, Excel, Power Query
 - **Visualization:** Tableau
 - **Machine Learning:** Scikit-learn, XGBoost
 
-### Projects
+### 🚀 Projects
 #### 1. Pose Estimation-based Interactive AI Program
 **SW/AI Theme Park | 2025.05–2025.06**
 
@@ -28,8 +28,8 @@
 
 **Repository:** [GitHub](https://github.com/AIDS-snowball/2025_1_colabo_lab)
 
-### Research
+### 📚 Research
 - Restaurant Review Topic Modeling & Recommendation Research (**Paper:** [IEEE Xplore](https://ieeexplore.ieee.org/document/10391550))
 
-### Contact
+### 📫 Contact
 - GitHub: https://github.com/yerin22
