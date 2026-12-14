@@ -15,7 +15,17 @@
 - **Machine Learning:** Scikit-learn, XGBoost
 
 ### Projects
-프로젝트 내용을 정리하고 있습니다.
+#### Pose Estimation-based Interactive AI Program
+**SW/AI Theme Park | 2025.05–2025.06**
+
+- 어린이 대상 동작 인식 기반 AI 체험 프로그램 개발
+- MediaPipe를 활용한 포즈 데이터 추출 및 데이터셋 구축
+- GCN, ST-GCN 등 다양한 딥러닝 모델 비교 및 성능 평가
+- GCN with Focal Loss 기반 최종 모델 선정
+- Streamlit 기반 웹 애플리케이션 구현
+
+**Tech Stack:** Python, MediaPipe, PyTorch, GCN, Streamlit
+**Repository:** [GitHub](https://github.com/AIDS-snowball/2025_1_colabo_lab)
 
 ### Research
 - Restaurant Review Topic Modeling & Recommendation Research
