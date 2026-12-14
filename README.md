@@ -31,5 +31,7 @@
 ### Research
 - Restaurant Review Topic Modeling & Recommendation Research
 
+**Paper:** [IEEE Xplore](https://ieeexplore.ieee.org/document/10391550)
+
 ### Contact
 - GitHub: https://github.com/yerin22
