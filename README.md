@@ -15,7 +15,7 @@
 - **Machine Learning:** Scikit-learn, XGBoost
 
 ### Projects
-#### Pose Estimation-based Interactive AI Program
+#### 1. Pose Estimation-based Interactive AI Program
 **SW/AI Theme Park | 2025.05–2025.06**
 
 - 어린이 대상 동작 인식 기반 AI 체험 프로그램 개발
